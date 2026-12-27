@@ -26,7 +26,6 @@ public record DifesaSemplice(String nome, TipoAttacco debolezza) implements Dife
             throw new IllegalArgumentException("La debolezza è obbligatoria");
         }
     }
-
     /**
      * {@inheritDoc}
      */
