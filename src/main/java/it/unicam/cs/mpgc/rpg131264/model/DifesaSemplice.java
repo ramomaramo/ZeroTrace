@@ -10,8 +10,7 @@ package it.unicam.cs.mpgc.rpg131264.model;
  */
 public record DifesaSemplice(String nome, TipoAttacco debolezza) implements Difesa {
 
-    private static final int MOLTIPLICATORE_DEBOLEZZA = 2;
-    private static final int MOLTIPLICATORE_NORMALE = 1;
+
 
     /**
      * Controlla i valori prima che vengano assegnati ai campi.

@@ -7,6 +7,8 @@ package it.unicam.cs.mpgc.rpg131264.model;
  * nuove difese senza modificarlo
  */
 public interface Difesa {
+     static final int MOLTIPLICATORE_DEBOLEZZA = 2;
+     static final int MOLTIPLICATORE_NORMALE = 1;
 
     /**
      * Restituisce il nome della difesa
