@@ -1,6 +1,5 @@
-package it.unicam.cs.mpgc.rpg131264.model;
+package it.unicam.cs.mpgc.rpg131264.model.combattimento;
 
-import it.unicam.cs.mpgc.rpg131264.model.combattimento.*;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
