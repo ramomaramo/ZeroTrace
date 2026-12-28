@@ -1,9 +1,10 @@
-package it.unicam.cs.mpgc.rpg131264.model;
+package it.unicam.cs.mpgc.rpg131264.model.combattimento;
+
 /**
  * Server esca: non ha debolezze e chi lo attacca
  * subisce una forte penalità sul trace.
  */
-public final class Honeypot implements Difesa{
+public final class Honeypot implements Difesa {
 
     private static final int PENALITA_TRACE = 30;
 

@@ -1,4 +1,4 @@
-package it.unicam.cs.mpgc.rpg131264.model;
+package it.unicam.cs.mpgc.rpg131264.model.combattimento;
 
 /**
  * Strumento con cui il giocatore attacca un nodo della rete.
