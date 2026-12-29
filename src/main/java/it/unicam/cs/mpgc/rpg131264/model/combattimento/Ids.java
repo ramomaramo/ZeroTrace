@@ -1,4 +1,4 @@
-package it.unicam.cs.mpgc.rpg131264.model;
+package it.unicam.cs.mpgc.rpg131264.model.combattimento;
 
 /**
  * Intrusion Detection System: debole alla persistenza,
