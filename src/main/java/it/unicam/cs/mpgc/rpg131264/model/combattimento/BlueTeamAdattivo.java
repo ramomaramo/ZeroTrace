@@ -34,7 +34,7 @@ public class BlueTeamAdattivo implements StrategiaDifensiva{
     }
 
     private int livello (TipoAttacco tipo){
-        //restituisce il valore della chiave ovvero il livello del tipo di attacco
+        //restituisce il valore della chiave ovvero il livello del tipo di attacco.
         //se non è stato associato alcun livello restituisce 0.
         return memoria.getOrDefault(tipo, 0);
     }
